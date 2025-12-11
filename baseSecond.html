@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>custom to ten</title>
+    <link rel="stylesheet" href="base.css">
+</head>
+<body>
+    <div class="container">
+        <p id="header">Base convertor</p>
+        <div class="inputBox">
+            <input type="text" class="inputLine" id="number" placeholder="Number to convert">
+            <input type="text" class="inputLine" id="base" placeholder="Base of the number">
+        </div>
+        <button onclick="toTen(document.getElementById('number').value , document.getElementById('base').value)">Convert!</button>
+        <div class="ans">
+            <p id="ans">Ans : </p>
+        </div>
+    </div>
+    <button onclick="location.href = 'baseFirst.html'" id="change">Convert ten to custom</button>
+    <script src="base.js"></script>
+</body>
+</html>

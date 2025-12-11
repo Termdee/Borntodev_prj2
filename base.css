@@ -1,0 +1,101 @@
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    font-family: "Playpen Sans", cursive;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    background: linear-gradient(to right,#FFC371,#FF5F6D);
+}
+.container {
+    width: 500px;
+    height: 550px;
+    background: 
+        linear-gradient(black,black) padding-box,
+        linear-gradient(to right, white , grey) border-box;
+    border-radius: 55px;
+    border: 5px solid transparent; 
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+}
+#header {
+    margin-top: 50px;
+    font-weight: bolder;
+    font-size: 1.5rem;
+    color: white;
+    text-decoration: underline;
+}
+.inputBox {
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}
+input[type="text"] {
+    margin-top: 20px;
+    font-family: "Playpen Sans", cursive;
+    font-optical-sizing: auto;
+    font-weight: bold;
+    font-size: 1.2rem;
+    width: 275px;
+    height: 40px;
+    border: solid 5px rgb(177, 173, 190);
+    border-radius: 30px;
+    transition: all .2s ease-in-out;
+}
+input[type="text"]:hover , input[type="text"]:focus{
+    transform: scale(1.1);
+}
+::placeholder {
+    color: lightslategrey;
+}
+button {
+    font-family: "Playpen Sans", cursive;
+    font-optical-sizing: auto;
+    font-weight: bold;
+    font-size: 1.2rem;
+    margin-top: 35px;
+    width: 100px;
+    height: 50px;
+    border-radius: 20px;
+    transition: all .2s ease-in-out;
+}
+button:hover {
+    transform: scale(1.2);
+    cursor: pointer;
+}
+.ans {
+    margin-top: 55px;
+    width: 325px;
+    height: 50px;
+    background: linear-gradient(135deg , rgb(203, 203, 203),grey);
+    border-radius: 55px;
+    border: solid 5px white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#ans {
+    font-weight: bold;
+    font-size: 1.3rem;
+}
+#change {
+    font-family: "Playpen Sans", cursive;
+    font-optical-sizing: auto;
+    font-weight: bold;
+    font-size: 1.2rem;
+    margin-top: 35px;
+    width: 250px;
+    height: 50px;
+    border-radius: 20px;
+    transition: all .3s ease-in-out;
+    z-index: 999;
+    position: absolute;
+    bottom: 50px;
+    right: 20px;
+}
+#change:hover {
+    transform: scale(1.2);
+}
